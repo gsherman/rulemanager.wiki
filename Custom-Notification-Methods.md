@@ -2,9 +2,12 @@
 
 [How to use a third-party SMS service to send SMS messages from rulemanager](http://blogs.dovetailsoftware.com/blogs/gsherman/archive/2009/04/06/sms-notifications-and-alerts.aspx)
 
-## How to use the cell provider's email to SMS gateway to send SMS messages from rulemanager:
+## email to SMS gateway
 
-1. Create pager_clerk.bat
+How to use the cell provider's email to SMS gateway to send SMS messages from rulemanager:
+
+* Create pager_clerk.bat
+
 ```
 @echo off
 REM typical calling sequence:
@@ -18,7 +21,8 @@ REM %6 is the <message to be sent>
 %POWERSHELL% ./send-email.ps1 %4 %6
 ```
 
-2. Create send-email.ps1:
+* Create send-email.ps1:
+
 ```
 param ([string] $recipients, [string] $message)
 $args = ,$args
@@ -34,11 +38,11 @@ $mailMessage.IsBodyHTML = $false;
 $smtpmail.Send($mailMessage);
 ```
 
-3. Set the paging application within the Rulemanager configuration to be pager_clerk.bat
+* Set the paging application within the Rulemanager configuration to be pager_clerk.bat
 
-4. For each employee, put their email to sms address in the pager field on the user/employee record.
+* For each employee, put their email to sms address in the pager field on the user/employee record.
 i.e. [5121234567@txt.att.net](mailto:5121234567@txt.att.net)
 
-5. Set the user's notification preference to Digital Pager for the desired urgency and on/off hours period.
+* Set the user's notification preference to Digital Pager for the desired urgency and on/off hours period.
 
-6. Test!
+* Test!
