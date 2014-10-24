@@ -6,7 +6,9 @@
 # Define a property to tell Rule Manager the time zone for the calendar
 
 ==Calendar Property== 
-For your first new calendar, define a property called @USERCAL150. Subsequent new calendar entries are @USERCAL151, @USERCAL152, and so on, sequenced in the same order as defined in the EL_TIME_TYPE control. IMPORTANT: Your user-defined calendar properties must start numbering at 150. The value in the property tells Rule Manager how to find a Business Calendar Header object (biz_cal_hdr) relative to the focus object (for example, Case) to use as the calendar.
+For your first new calendar, define a property called @USERCAL150. Subsequent new calendar entries are @USERCAL151, @USERCAL152, and so on, sequenced in the same order as defined in the EL_TIME_TYPE control. 
+
+IMPORTANT: Your user-defined calendar properties must start numbering at 150. The value in the property tells Rule Manager how to find a Business Calendar Header object (biz_cal_hdr) relative to the focus object (for example, Case) to use as the calendar.
 
 ```
 object type="prop_name" name="usercal150"
