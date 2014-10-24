@@ -26,10 +26,10 @@ Rule Properties can be created, edited, deleted using the Clarify Classic Client
 
 ## Learn More about rule properties
 See the Advanced Business Rules (part 1) slides: 
-[[Training and Presentations|http://rulemanager.wikispaces.com/Training+and+Presentations]]
-[[http://nextgencon.com/2011/04/25/data-paths-and-expressions-part-1/]]
-[[http://nextgencon.com/2011/05/01/database-path-contexts-part-2/]]
+[Training and Presentations](Training and Presentations)
+[Data paths and expressions part 1](http://nextgencon.com/2011/04/25/data-paths-and-expressions-part-1/)
+[Data paths and expressions part 2](http://nextgencon.com/2011/05/01/database-path-contexts-part-2/)
 
-[[http://support.dovetailsoftware.com/selfservice/solutions/show/544|Using Rule Properties that traverse a MTM or OTM relation]]
+[Using Rule Properties that traverse a MTM or OTM relation](http://support.dovetailsoftware.com/selfservice/solutions/show/544)
 
-Business Rule Examples
+[Business Rule Examples](Business Rule Examples)
