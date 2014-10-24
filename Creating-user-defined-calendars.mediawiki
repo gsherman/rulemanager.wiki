@@ -1,0 +1,35 @@
+=To add user-defined calendars= 
+# Edit the Business Rule Actions form (ID = 474) using UI Editor
+# Add your new business calendar to the EL_TIME_TYPE control. Add your business calendar entry or entries to the end of the List Items. Enter values in the Item field only; the User Data field is not used.
+# Save the customized Business Rule Actions form as a user version, and add the user version to the correct resource configuration(s).
+# Define a property to tell Rule Manager which data path to use to find the new business calendar entry.
+# Define a property to tell Rule Manager the time zone for the calendar
+
+==Calendar Property== 
+For your first new calendar, define a property called @USERCAL150. Subsequent new calendar entries are @USERCAL151, @USERCAL152, and so on, sequenced in the same order as defined in the EL_TIME_TYPE control. IMPORTANT: Your user-defined calendar properties must start numbering at 150. The value in the property tells Rule Manager how to find a Business Calendar Header object (biz_cal_hdr) relative to the focus object (for example, Case) to use as the calendar.
+
+```
+object type="prop_name" name="usercal150"
+unique_field = "obj_type","prop_name"
+fields
+obj_type = 0;
+prop_name = "@USERCAL150";
+path_name = "case_currq2queue:queue2site:site2biz_cal_hdr:objid";
+end_fields
+end_object name="usercal150" 
+```
+
+==**Time Zone Property**== 
+Define a property for the time zone the calendar uses when resolving times in the running application.
+```
+object type="prop_name" name="usercaltz150"
+unique_field = "obj_type","prop_name"
+fields
+obj_type = 0;
+prop_name = "@USERCALTZ150";
+path_name = "case_currq2queue:queue2site:objid";
+end_fields
+end_object name="usercaltz150" 
+```
+
+This Calendar Time Zone property is similar to the Calendar property described earlier, except for its name and its pointer to a valid site objid.Name the Calendar Time Zone property @USERCALTZn, where n is the same number as the corresponding Calendar property.
