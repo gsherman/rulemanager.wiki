@@ -4,7 +4,7 @@
 
 * [[User-defined Business Rule Event example]] (Change Contact on a Case)
 
-* [[http://dovetailsoftware.com/clarify/gsherman/2012/09/13/custom-events-in-clarifydovetail-change-priority/|User-defined Business Rule Event example]] (Change Priority on a case)
+* [User-defined Business Rule Event example (Change Priority on a case)](http://dovetailsoftware.com/clarify/gsherman/2012/09/13/custom-events-in-clarifydovetail-change-priority/)
 
 * [User Defined Business Rule Event Creation Times.doc](https://github.com/gsherman/rulemanager/blob/master/docs/User%20Defined%20Business%20Rule%20Event%20Creation%20Times.doc?raw=true)
 
