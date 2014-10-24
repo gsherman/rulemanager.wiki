@@ -1,6 +1,5 @@
 ## Assorted Tidbits of Information 
 
-
 ## Forward To Supervisor If There Is No Supervisor
 If the employee's preferences is set to Forward to Supervisor, and the employee does not have a supervisor, then Email is used as a notification preference. 
 
@@ -31,14 +30,17 @@ For example: There is a scheduled application event for Case 1 and Case 1 is del
 When Rulemanager notifies a user by pager (text, digital, tone), it shells out and calls the pager clerk executable/script.
 The path and pager clerk exe name is defined in the rulemanager configuration
 The shell looks like:
+```
 \path\pager_clerk.exe -p <pager_type> -t <employees pager number> -m <message to be sent> -e <employees email address>
+```
 The pager types map as follows:
 * text pager: SKY_WORD
 * digital pager: DIGITAL
 * tone pager: SKY_PAGER
+
 If sending to a tone or digital pager, then the abbreviatted message is used. If sending to a text pager, then the full message is used.
 
 ## Trend Tracker
-Trend Tracker is an older way of tracking trends. It basically runs a query on a defined interval, and records the count of rows returned for teh query. This information is saved to the database, and can then be used to report and graph on trends.
+Trend Tracker is an older way of tracking trends. It basically runs a query on a defined interval, and records the count of rows returned for the query. This information is saved to the database, and can then be used to report and graph on trends.
 Trend Tracker is considered outdated, and is not typically used anymore.
 
