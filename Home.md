@@ -1,4 +1,4 @@
-# Rulemanager Companion Wiki
+![rulemanager logo](https://github.com/gsherman/rulemanager/blob/master/images/logo.png "Rulemanager logo")
 
 This site contains information relevant to the Rulemanager component of a Clarify / Dovetail system.
 
