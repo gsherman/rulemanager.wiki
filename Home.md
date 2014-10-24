@@ -7,7 +7,7 @@ Rulemanager is essentially an ECA (Event-Condition-Action) engine
 Most rulemanager actions are defined by business rules
 
 ## Where to start
-* View the [FAQ](faq.md)
+* View the [FAQ](faq)
 * Contribute your knowledge
 * Explore this site. The navigation links on the right will help.
 
