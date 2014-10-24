@@ -25,31 +25,33 @@ OK, now onto the good stuff.
 You can do this one of two ways.
 
 Using Clarify UI Editor, Modify Form 472
-Modify the control named "SEL_EVENT"
-Add an Item of "Change Priority"
-Add a Path of CASE
-Add a Value List Name of USER1001
-Save it & Add this form to the proper Resource Configs
+* Modify the control named "SEL_EVENT"
+* Add an Item of "Change Priority"
+* Add a Path of CASE
+* Add a Value List Name of USER1001
+* Save it & Add this form to the proper Resource Configs
 (This allows your custom event to be visible in the Clarify Client and in DovetailAdmin).
 
 - OR -
 
 Modify $DovetailAdmin\pages\biz_rule\inc_lists.asp
-Locate the function DdlEvents()
-Add your custom event option, for example:
+* Locate the function DdlEvents()
+* Add your custom event option, for example:
+```
 out += '<option ';
 out += 'value="USER1001" ';
 out += 'object="CASE"';
 out += '>Change Contact</option>' ;
+```
 (This allows your custom event to be visible only in DovetailAdmin).
 
 2 Create a time_bomb record when the Change Contact event occurs.
 We'll add some code to $DovetailAgent/pages/case/change_contact.asp.
-See: https://gist.github.com/gsherman/7254615
+See: [https://gist.github.com/gsherman/7254615](https://gist.github.com/gsherman/7254615)
 
 That's it. Lets test it.
-Log into DovetailAdmin, create a new business rule, and you should see "Change Contact" on the list of available events.
-Open up DovetailAgent, change the contact on a case, and you should see the rule get fired.
+* Log into DovetailAdmin, create a new business rule, and you should see "Change Contact" on the list of available events.
+* Open up DovetailAgent, change the contact on a case, and you should see the rule get fired.
 
 If you want more details on custom events, this blog post has more details and more code examples.
 http://dovetailsoftware.com/clarify/gsherman/2012/09/13/custom-events-in-clarifydovetail-change-priority/
