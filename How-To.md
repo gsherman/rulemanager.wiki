@@ -14,4 +14,4 @@
 
 * [[creating user-defined calendars]]
 
-* [Troubleshooting bad time bombs](ttp://www.dovetailsoftware.com/blogs/gsherman/archive/2012/11/01/troubleshooting-bad-time-bombs)
+* [Troubleshooting bad time bombs](http://www.dovetailsoftware.com/blogs/gsherman/archive/2012/11/01/troubleshooting-bad-time-bombs)
