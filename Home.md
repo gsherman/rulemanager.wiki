@@ -3,12 +3,12 @@
 This site contains information relevant to the Rulemanager component of a Clarify / Dovetail system.
 
 ##Overview
-Rulemanager is essentially an ECA (Event-Condition-Action) engine
+Rulemanager is essentially an ECA (Event-Condition-Action) engine.
 Most rulemanager actions are defined by business rules
 
 ## Where to start
 * View the [FAQ](faq)
-* Contribute your knowledge
+* Contribute your knowledge with a pull request
 * Explore this site. The navigation links on the right will help.
 
 ## Training and Presentations
