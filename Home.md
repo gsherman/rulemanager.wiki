@@ -12,8 +12,8 @@ Most rulemanager actions are defined by business rules
 * Explore this site. The navigation links on the right will help.
 
 ## Training and Presentations
-View Training and Presentations about Rulemanager and Business Rules
+View [Training and Presentations](Training-and-Presentations) about Rulemanager and Business Rules
 
 ## Rulemanagers 
-* Clarify Rulemanager
-* Dovetail Rulemanager
+* [Clarify Rulemanager](Clarify-Rulemanager)
+* [Dovetail Rulemanager](Dovetail-Rulemanager)
