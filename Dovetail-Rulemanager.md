@@ -1,9 +1,9 @@
 ## Dovetail Rulemanager 
-* [http://www.dovetailsoftware.com/resources/docs.aspx?product=RuleManager](Product Documentation)
-* [http://www.dovetailsoftware.com/search/node/RuleManager%20type:blog](Blog Posts about Rulemanager)
-* [http://blogs.dovetailsoftware.com/tags/business-rule](Blog Posts about Business Rules)
-* [http://support.dovetailsoftware.com/selfservice/products/RuleManager/solutions](Knowledgebase articles about Rulemanager)
-* [http://support.dovetailsoftware.com/documentation/RuleManager/1.2.5/html/2245.htm](Comparison to Clarify Rulemanager)
+* [Product Documentation](http://www.dovetailsoftware.com/resources/docs.aspx?product=RuleManager)
+* [Blog Posts about Rulemanager](http://www.dovetailsoftware.com/search/node/RuleManager%20type:blog)
+* [Blog Posts about Business Rules](http://blogs.dovetailsoftware.com/tags/business-rule)
+* [Knowledgebase articles about Rulemanager](http://support.dovetailsoftware.com/selfservice/products/RuleManager/solutions)
+* [Comparison to Clarify Rulemanager](http://support.dovetailsoftware.com/documentation/RuleManager/1.2.5/html/2245.htm)
 
 ## Platform Support
 * Windows XP or higher ( includes Windows Server 2003, Server 2008, and Windows 7)
