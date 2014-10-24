@@ -3,8 +3,8 @@
 Rulemanager is an important component or a Clarify or Dovetail System. It is a server process that processes events that happen in the system.
 
 ## Who makes Rulemanager?
-[Clarify](http://www.clarify.com) (now Amdocs) has their version of Rulemanager. View the [Clarify Rulemanager](Clarify-Rulemanager) wiki page
-[Dovetail Software](http://www.dovetailsoftware.com) has their own version of Rulemanager. View the [Dovetail Rulemanager](Dovetail-Rulemanager) wiki page
+* [Clarify](http://www.clarify.com) (now Amdocs) has their version of Rulemanager. View the [Clarify Rulemanager](Clarify-Rulemanager) wiki page
+* [Dovetail Software](http://www.dovetailsoftware.com) has their own version of Rulemanager. View the [Dovetail Rulemanager](Dovetail-Rulemanager) wiki page
 
 ## Can I create my own business rule events?
 Yes! Check out [User-defined Business Rule Events.doc](https://github.com/gsherman/rulemanager/blob/master/docs/User-defined%20Business%20Rule%20Events.doc?raw=true)
