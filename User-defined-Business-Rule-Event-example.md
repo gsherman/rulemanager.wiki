@@ -21,7 +21,7 @@ This value of 1001 is used in both steps 1 and 2. So if you use a different valu
 
 OK, now onto the good stuff.
 
-1. Add Change Contact to the list of events
+1 Add Change Contact to the list of events
 You can do this one of two ways.
 
 Using Clarify UI Editor, Modify Form 472
@@ -43,7 +43,7 @@ out += 'object="CASE"';
 out += '>Change Contact</option>' ;
 (This allows your custom event to be visible only in DovetailAdmin).
 
-2. Create a time_bomb record when the Change Contact event occurs.
+2 Create a time_bomb record when the Change Contact event occurs.
 We'll add some code to $DovetailAgent/pages/case/change_contact.asp.
 See: https://gist.github.com/gsherman/7254615
 
