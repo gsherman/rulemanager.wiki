@@ -1,6 +1,6 @@
-==****Business Rule Examples****== 
+==Business Rule Examples== 
 
-===**Notify the owner when someone else logs a note to their case**=== 
+===Notify the owner when someone else logs a note to their case=== 
 
 **Object Type:** Case
 **Rule Name/Description:** Notify the owner when someone else logs a note to their case
@@ -22,7 +22,7 @@ Notes that were logged:
 <span style="font-family: Tahoma,Arial,Helvetica,sans-serif; line-height: normal;">[Notes] </span>
 ----
 
-<span style="font-family: Tahoma,Arial,Helvetica,sans-serif; line-height: normal;">**Notify the case owner when case is modified via the web.**</span>
+**Notify the case owner when case is modified via the web.**</span>
 
 
 **Object Type:** Case
