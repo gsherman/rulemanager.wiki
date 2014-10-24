@@ -1,4 +1,4 @@
-## Dovetail Rulemanager 
+
 * [Product Documentation](http://www.dovetailsoftware.com/resources/docs.aspx?product=RuleManager)
 * [Blog Posts about Rulemanager](http://www.dovetailsoftware.com/search/node/RuleManager%20type:blog)
 * [Blog Posts about Business Rules](http://blogs.dovetailsoftware.com/tags/business-rule)
