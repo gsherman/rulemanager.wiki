@@ -32,7 +32,7 @@ Using Clarify UI Editor, Modify Form 472
 * Save it & Add this form to the proper Resource Configs
 (This allows your custom event to be visible in the Clarify Client and in DovetailAdmin).
 
-- OR -
+---OR---
 
 Modify $DovetailAdmin\pages\biz_rule\inc_lists.asp
 * Locate the function DdlEvents()
