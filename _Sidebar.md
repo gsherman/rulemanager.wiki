@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/gsherman/rulemanager/wiki)
 - [Dovetail Rulemanager](Dovetail-rulemanager)
-- [Clarify Rulemanager](clarify-rulemanagers)
+- [Clarify Rulemanager](clarify-rulemanager)
 - [FAQ](https://github.com/gsherman/rulemanager/wiki/FAQ)
 
 ### Business Rules
