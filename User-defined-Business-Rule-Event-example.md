@@ -1,13 +1,17 @@
 # Example: User-defined Business Rule Event
-### Event: Change Contact on a case
-### Application: Dovetail Agent 4.x
+
+**Event: Change Contact on a case**
+
+**Application: Dovetail Agent 4.x**
 
 Out of the box, there is not a business rule event for change contact. This is true for both Clarify itself and for Dovetail. The reason for this is that there is not a time_bomb record created when a Change Contact activity occurs, so there's no way for Rulemanager to know when a Change Contact activity occurs. But, we have the power to fix all of this!
 
 This involves a bit of coding, and knowing about your custom events.
 There's two steps to this process:
+
 1. Add Change Contact to the list of events
-1. Create a time_bomb record when the Change Contact event occurs.
+
+2. Create a time_bomb record when the Change Contact event occurs.
 
 Important! This is a custom event for your system. So you need to know the next available ID for your user-defined event.
 In my example below, I'm using 1001. If USER1001 is already in use, then use USER1002, etc.
