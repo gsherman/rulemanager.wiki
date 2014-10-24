@@ -21,7 +21,7 @@ end_fields
 end_object name="usercal150" 
 ```
 
-==**Time Zone Property**== 
+==Time Zone Property== 
 Define a property for the time zone the calendar uses when resolving times in the running application.
 ```
 object type="prop_name" name="usercaltz150"
