@@ -1,6 +1,6 @@
 ## SMS Notifications
 
-[How to use a third-party SMS service to send SMS messages from rulemanager](http://blogs.dovetailsoftware.com/blogs/gsherman/archive/2009/04/06/sms-notifications-and-alerts.aspx)
+[How to use a third-party SMS service to send SMS messages from rulemanager](http://dovetailsoftware.com/clarify/gsherman/2009/04/06/sms-notifications-and-alerts/)
 
 ## email to SMS gateway
 
