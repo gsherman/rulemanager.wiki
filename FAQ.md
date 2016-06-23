@@ -7,7 +7,7 @@ Rulemanager is an important component or a Clarify or Dovetail System. It is a s
 * [Dovetail Software](http://www.dovetailsoftware.com) has their own version of Rulemanager. View the [Dovetail Rulemanager](Dovetail-Rulemanager) wiki page
 
 ## Can I create my own business rule events?
-Yes! Check out [User-defined Business Rule Events.doc](https://github.com/gsherman/rulemanager/blob/master/docs/User-defined%20Business%20Rule%20Events.doc?raw=true)
+Yes! Check out [User-defined Business Rule Events.doc](https://github.com/gsherman/rulemanager/blob/master/docs/User-defined%20Business%20Rule%20Events.doc?raw=true) and -[Creating User Defined Business Rule Events](https://github.com/gsherman/rulemanager/wiki/Creating-User-Defined-Business-Rule-Events)
 
 ## Can I create my own business rule event creation times?
 Yes! Check out [User Defined Business Rule Event Creation Times.doc](https://github.com/gsherman/rulemanager/blob/master/docs/User%20Defined%20Business%20Rule%20Event%20Creation%20Times.doc?raw=true)
