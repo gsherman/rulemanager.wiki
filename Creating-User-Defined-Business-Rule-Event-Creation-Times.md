@@ -1,5 +1,3 @@
-# Custom Event Creation Times for Business Rule Actions
-
 Dovetail Admin replicates the Clarify static list of baseline event creation times, in DdlActionFrom function of the `\pages\biz_rule\inc_lists.asp` module. 
 
 Dovetail Admin does not retrieve custom  event creation times from the `MBT_37` list of Clarify form 474. 
