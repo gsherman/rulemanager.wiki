@@ -19,6 +19,7 @@
 
 ### Custom
 - [How To](https://github.com/gsherman/rulemanager/wiki/How-To)
+- [Creating User Defined Business Rule Events](https://github.com/gsherman/rulemanager/wiki/Creating-User-Defined-Business-Rule-Events)
 - [User Defined Calendars](https://github.com/gsherman/rulemanager/wiki/Creating-user-defined-calendars)
 - [Custom Notification Methods](https://github.com/gsherman/rulemanager/wiki/Custom-Notification-Methods)
 - [User defined Business Rule Event example](https://github.com/gsherman/rulemanager/wiki/User-defined-Business-Rule-Event-example)
