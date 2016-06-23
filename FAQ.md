@@ -7,10 +7,14 @@ Rulemanager is an important component or a Clarify or Dovetail System. It is a s
 * [Dovetail Software](http://www.dovetailsoftware.com) has their own version of Rulemanager. View the [Dovetail Rulemanager](Dovetail-Rulemanager) wiki page
 
 ## Can I create my own business rule events?
-Yes! Check out [User-defined Business Rule Events.doc](https://github.com/gsherman/rulemanager/blob/master/docs/User-defined%20Business%20Rule%20Events.doc?raw=true) and -[Creating User Defined Business Rule Events](https://github.com/gsherman/rulemanager/wiki/Creating-User-Defined-Business-Rule-Events)
+Yes! Check out:
+* [Creating User Defined Business Rule Events](https://github.com/gsherman/rulemanager/wiki/Creating-User-Defined-Business-Rule-Events)
+* [User-defined Business Rule Events.doc](https://github.com/gsherman/rulemanager/blob/master/docs/User-defined%20Business%20Rule%20Events.doc?raw=true)
 
 ## Can I create my own business rule event creation times?
-Yes! Check out [User Defined Business Rule Event Creation Times.doc](https://github.com/gsherman/rulemanager/blob/master/docs/User%20Defined%20Business%20Rule%20Event%20Creation%20Times.doc?raw=true)
+Yes! Check out 
+* [Creating User Defined Business Rule Event Creation Times](https://github.com/gsherman/rulemanager/wiki/Creating-User-Defined-Business-Rule-Event-Creation-Times)
+* [User Defined Business Rule Event Creation Times.doc](https://github.com/gsherman/rulemanager/blob/master/docs/User%20Defined%20Business%20Rule%20Event%20Creation%20Times.doc?raw=true)
 
 ## What do the flags mean within a time bomb record?
 Check out [Business Rule Time Bombs.Doc](https://github.com/gsherman/rulemanager/blob/master/docs/Business%20Rule%20Time%20Bombs.Doc?raw=true)
