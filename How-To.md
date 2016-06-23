@@ -8,6 +8,8 @@
 
 * [User-defined Business Rule Event example (Change Priority on a case)](http://dovetailsoftware.com/clarify/gsherman/2012/09/13/custom-events-in-clarifydovetail-change-priority/)
 
+* [Creating User Defined Business Rule Event Creation Times](https://github.com/gsherman/rulemanager/wiki/Creating-User-Defined-Business-Rule-Event-Creation-Times)
+
 * [User Defined Business Rule Event Creation Times.doc](https://github.com/gsherman/rulemanager/blob/master/docs/User%20Defined%20Business%20Rule%20Event%20Creation%20Times.doc?raw=true)
 
 * [Business Rule Time Bombs.Doc](https://github.com/gsherman/rulemanager/blob/master/docs/Business%20Rule%20Time%20Bombs.Doc?raw=true)
