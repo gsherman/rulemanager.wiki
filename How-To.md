@@ -1,5 +1,7 @@
 ## How-To
 
+- [Creating User Defined Business Rule Events](https://github.com/gsherman/rulemanager/wiki/Creating-User-Defined-Business-Rule-Events)
+
 * [User-defined Business Rule Events.doc](https://github.com/gsherman/rulemanager/blob/master/docs/User-defined%20Business%20Rule%20Events.doc?raw=true)
 
 * [[User-defined Business Rule Event example]] (Change Contact on a Case)
