@@ -3,7 +3,7 @@ Dovetail Admin replicates the Clarify static list of baseline event creation tim
 Dovetail Admin does not retrieve custom  event creation times from the `MBT_37` list of Clarify form 474. 
 
 
-## Dovetail Admin 3.6 and later
+## Dovetail Agent 14 and later, Dovetail Admin 3.6 and later
 
 Each custom event creation time is stored in table_prop_name using the following columns:
 
@@ -32,7 +32,7 @@ END_OBJECT  NAME=Next_Action_Due_Date
 ```
 
 
-If a new custom event creation time is needed, add it to the \files\custom_event_creation_times.dat file and import with DIET. The new and/or updated custom event creation times will be immediately available upon page refresh in the From drop-down list on Frequency & Messages tab of the Manage Business Rules - Action window.
+If a new custom event creation time is needed, add it to the \files\custom_event_creation_times.dat file and import with DIET. The new and/or updated custom event creation times will be immediately available upon page refresh in the Business Rules - Actions.
 
 ## Dovetail Admin 3.5 and earlier
 Dovetail system administrator would modify `DdlActionFrom` function code to add a custom event creation time in the following fashion:
